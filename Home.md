@@ -1,6 +1,6 @@
-# Pecha 2
+# pecha2
 
-Pecha 2 is a desktop word processor for Tibetan writing and traditional pecha (loose-leaf) books, for Windows and Mac.
+pecha2 is a desktop word processor for Tibetan writing and traditional pecha (loose-leaf) books, for Windows and Mac.
 
 ## Getting help
 
